@@ -1,0 +1,13 @@
+Loja;Categoria;Preco_Unitario;Quantidade
+Centro;Bebidas;6,50;40
+Centro;Bebidas;12,90;15
+Centro;Padaria;1,20;120
+Centro;Hortifruti;4,80;60
+Norte;Bebidas;7,20;35
+Norte;Bebidas;14,50;12
+Norte;Padaria;1,10;150
+Norte;Hortifruti;5,20;45
+Sul;Bebidas;5,90;50
+Sul;Bebidas;11,00;20
+Sul;Padaria;1,30;100
+Sul;Hortifruti;4,50;70
